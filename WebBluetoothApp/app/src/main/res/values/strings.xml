@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Web &amp; Impresora BT</string>
+    <string name="url_hint">Ingresa la URL aquí...</string>
+    <string name="btn_go">IR</string>
+    <string name="bt_connect">Bluetooth</string>
+    <string name="status_disconnected">Sin conexión</string>
+</resources>

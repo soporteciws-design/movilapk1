@@ -1,0 +1,8 @@
+// Archivo de configuración del proyecto (nivel raíz)
+plugins {
+    id 'com.android.application' version '8.2.2' apply false
+}
+
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}
